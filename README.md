@@ -39,7 +39,7 @@ Ensure your project directory follows the structure below:
 Handson-L10-Spark-Streaming-MachineLearning-MLib/
 ├── output_screenshots
     |- Output screenshot for task 4 (task4.png)
-    |- Output screenshot for task 5
+    |- Output screenshot for task 5 (task5.png)
 ├── task4.py
 ├── task5.py
 ├── data_generator.py
